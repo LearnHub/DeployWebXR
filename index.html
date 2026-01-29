@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple WebXR Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #1a1a2e;
+      color: white;
+    }
+    #info {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 100;
+    }
+    h1 {
+      margin: 0 0 10px 0;
+      font-size: 1.5rem;
+    }
+    p {
+      margin: 0;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div id="info">
+    <h1>Simple WebXR Demo</h1>
+    <p id="status">Checking WebXR support...</p>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

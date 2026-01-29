@@ -1,0 +1,17 @@
+{
+  "name": "deploy-webxr",
+  "version": "1.0.0",
+  "description": "Simple WebXR demo for GitHub Pages deployment",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
