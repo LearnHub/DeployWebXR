@@ -1,8 +1,12 @@
 # Deploy WebXR to GitHub Pages
 
-A simple WebXR VR demo with automatic deployment to GitHub Pages. Use this as a template for your own WebXR projects.
+A simple WebXR demo you can use as a template for your own WebXR projects. It uses [Vite](https://vite.dev/) to bundle the application files and GitHub to host them. You will need to sign up to GitHub, but it's free and standard software management practice.
 
 **Live demo**: https://learnhub.github.io/DeployWebXR/
+
+If you are using AI-assisted development you can just point it at this project and tell it:
+
+> update this project to use the build and deploy approach shown here: https://github.com/LearnHub/DeployWebXR
 
 ## Quick Start
 
