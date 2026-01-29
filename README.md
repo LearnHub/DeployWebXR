@@ -1,12 +1,27 @@
 # Deploy WebXR to GitHub Pages
 
-A simple WebXR demo you can use as a template for your own WebXR projects. It uses [Vite](https://vite.dev/) to bundle the application files and GitHub to host them. You will need to sign up to GitHub, but it's free and a standard development tool.
+A simple demo that you can use as a template for your own WebXR projects. 
+It uses [Vite](https://vite.dev/) to bundle the application files and [GitHub Pages](https://docs.github.com/en/pages) to host them. 
+Whenever you push changes to GitHub it will deploy them automatically with a [GitHub Action](./.github/workflows/deploy.yml). 
+To use it you will need to sign up to GitHub, but it's free and the defacto standard for source code hosting.
 
 **Live demo**: https://learnhub.github.io/DeployWebXR/
 
-If you are using AI-assisted development you can just point it at this project and tell it:
+If you are using AI-assisted development you can just point it at this project and tell it to:
 
-> update this project to use the build and deploy approach shown here: https://github.com/LearnHub/DeployWebXR
+> update this project to use the build and deploy approach described here: https://github.com/LearnHub/DeployWebXR
+
+## Sharing on ClassVR
+
+The easiest way to share the published application is to scan the URL as a QR code from your ClassVR headset:
+
+![QR Code](https://api.qrserver.com/v1/create-qr-code/?format=svg&qzone=2&data=https://github.com/LearnHub/DeployWebXR)
+
+You can also add the URL to a shared playlist from the [management pages](https://portal.classvr.com/manage/categories.cfm):
+
+- Select the playlist you want to add to and then click the Add New Website action button
+- Enter the deployment URL and click [Add Website
+- This creates a track in this playlist that can be managed from within the ClassVR Portal and sent to headsets
 
 ## Quick Start
 
@@ -146,6 +161,12 @@ Check that `base` in `vite.config.js` matches your repository name exactly, incl
 - Ensure you're accessing via HTTPS (not HTTP)
 - Check browser support at [caniuse.com/webxr](https://caniuse.com/webxr)
 - On desktop, install a WebXR emulator extension for testing
+
+## Node Package Manager
+
+This demo uses the [Node Package Manager](https://www.npmjs.com/) (npm) to manage scripts and libraries like vite.
+This is a common way of managing projects even if they don't use NodeJS because npm is has a rich set of tools and is well documented.
+It is not a requirement and you there are many other ways to deploy code to GitHub.
 
 ## Resources
 
